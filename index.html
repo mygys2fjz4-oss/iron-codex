@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iron Codex Alpha 0.1</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>📖 Iron Codex</h1><p>Alpha 0.1</p></header>
+<main>
+<section class="card">
+<h2>Welcome</h2>
+<p>The book that records your journey.</p>
+<button onclick="document.getElementById('entry').scrollIntoView({behavior:'smooth'})">Begin Today's Entry</button>
+</section>
+
+<section id="entry" class="card">
+<h2>Today's Entry</h2>
+<label>Date</label><input type="date">
+<label>Scale Weight</label><input type="number" inputmode="decimal">
+<label>Calories</label><input type="number" inputmode="numeric">
+<label>Protein</label><input type="number" inputmode="numeric">
+<label>Fat</label><input type="number" inputmode="numeric">
+<label>Carbs</label><input type="number" inputmode="numeric">
+<label>Steps</label><input type="number" inputmode="numeric">
+<label>Notes</label><textarea></textarea>
+<button>Save Entry</button>
+</section>
+</main>
+<script src="app.js"></script>
+</body></html>
